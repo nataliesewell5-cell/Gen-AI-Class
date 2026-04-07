@@ -14,3 +14,7 @@ Files
 - README.md
 - assistant_draft.md
 - final_version.md
+
+
+## Walkthrough Video
+https://youtu.be/IyBIvfhnfvU
